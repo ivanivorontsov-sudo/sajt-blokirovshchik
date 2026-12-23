@@ -71,7 +71,7 @@ public sealed class MainWindow : Window
         var sites = new TextBox { AcceptsReturn = true, MinHeight = 90, TextWrapping = TextWrapping.Wrap, Padding = new Thickness(6),
             VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Text = "" };
         _root.Children.Add(sites);
-        _root.Children.Add(Ui.Label("Например: youtube.com, vk.com, instagram.com", 11, color: Ui.Muted));
+        _root.Children.Add(Ui.Label("Например: youtube.com, vk.com, ok.ru", 11, color: Ui.Muted));
 
         var browserBoxes = BrowserChecks(BrowserPolicy.DefaultBrowsers());
         _root.Children.Add(Ui.Label("Браузеры, где блокировать:", bold: true));
