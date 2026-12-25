@@ -275,3 +275,4 @@ public sealed class MainWindow : Window
         base.OnClosed(e);
     }
 }
+
